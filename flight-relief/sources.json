@@ -1,0 +1,98 @@
+{
+  "tileSource": "https://registry.opendata.aws/terrain-tiles/",
+  "attribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "size": 177,
+  "data": [
+    {
+      "site": "hai-van",
+      "center": [
+        16.205,
+        108.155
+      ],
+      "widthMeters": 8200,
+      "heightMeters": 12300,
+      "tiles": 12,
+      "min": -6,
+      "max": 970,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "da-lat",
+      "center": [
+        11.894,
+        108.426
+      ],
+      "widthMeters": 7600,
+      "heightMeters": 11800,
+      "tiles": 9,
+      "min": 1057,
+      "max": 1811,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "ta-xua",
+      "center": [
+        21.311,
+        104.385
+      ],
+      "widthMeters": 9100,
+      "heightMeters": 13400,
+      "tiles": 9,
+      "min": 313,
+      "max": 2724,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "estuary",
+      "center": [
+        10.787,
+        106.747
+      ],
+      "widthMeters": 8200,
+      "heightMeters": 12100,
+      "tiles": 8,
+      "min": -35,
+      "max": 39,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "delta",
+      "center": [
+        10.955,
+        106.694
+      ],
+      "widthMeters": 8100,
+      "heightMeters": 12200,
+      "tiles": 8,
+      "min": -7,
+      "max": 49,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "mui-ne",
+      "center": [
+        10.969,
+        108.323
+      ],
+      "widthMeters": 8600,
+      "heightMeters": 12100,
+      "tiles": 8,
+      "min": -8,
+      "max": 252,
+      "rowOrder": "north toward south"
+    },
+    {
+      "site": "bach-ma",
+      "center": [
+        16.212,
+        107.876
+      ],
+      "widthMeters": 8700,
+      "heightMeters": 13200,
+      "tiles": 12,
+      "min": 1,
+      "max": 1453,
+      "rowOrder": "north toward south"
+    }
+  ]
+}

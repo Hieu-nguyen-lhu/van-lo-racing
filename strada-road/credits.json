@@ -1,0 +1,26 @@
+{
+  "project": "Strada",
+  "author": "Leonxlnx and Strada contributors",
+  "source": "https://github.com/Leonxlnx/Strada",
+  "commit": "49c6e860c5370dbeac152e8b1a59f57cb88c219a",
+  "license": "MIT, see LICENSE.txt",
+  "encoding": "RGB data, linear; resized lossless WebP; modified for Van Lo",
+  "files": {
+    "chip": {
+      "source": "public/surface/chip.png",
+      "sourceSha256": "2f63f9f55971623bfcadf13e2659e5fe627681385f0614b4220077d8731780a4",
+      "packed": "chip-data.webp",
+      "channels": "dX,dY,luma",
+      "width": 768,
+      "size": 1541416
+    },
+    "weather": {
+      "source": "public/surface/weather.png",
+      "sourceSha256": "a6cbc92c56cc648b5fcb3999c14c18d5b94d074b27d7894c6ccdd3716224a7d1",
+      "packed": "weather-data.webp",
+      "channels": "tone,wetness,crack",
+      "width": 832,
+      "size": 875258
+    }
+  }
+}

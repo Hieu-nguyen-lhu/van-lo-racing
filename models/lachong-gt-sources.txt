@@ -1,0 +1,7 @@
+Lac Hong GT visual body adaptation for Van Lo
+Sources: Leonxlnx/Strada, public/models/0.car and public/models/0-lite.car, MIT.
+Copyright (c) 2026 Leonxlnx and Strada contributors. Full license: ../STRADA-LICENSE.txt
+https://github.com/Leonxlnx/Strada
+Input SHA-256 (0.car): 939d436e2c6f13562035ba1e2e7f6636535f5175d7de9c5dbf08fcfd785ab4bf
+Input SHA-256 (0-lite.car): 0e22ccb83d7575e876523eb8c217b7c654d2560549bc1ae15866ff322a628502
+Adaptation: transposed local axes, resized overhangs and wheel arches to the game's GT wheel rig, removed original registration and body badges, split material zones and reused baked vertex occlusion; Vạn Lộ registration, paint and physically sprung wheel transforms. Original Vạn Lộ wheel/caliper assets: Tevy CC0, https://tevy.dev. No Strada film or music content or game logo included.

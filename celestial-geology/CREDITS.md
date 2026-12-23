@@ -1,0 +1,4 @@
+# Floating-island geology
+- [Rock Face 01](https://polyhaven.com/a/rock_face_01) is a CC0 mesh with 20,174 original triangles. A single signed 32×32 terrain relief patch sampled from its scanned geometry is stored as source data in `src/celestial-geology-relief.js`. It continuously bends the existing substrates. The separately stamped GLB trial was rejected and is not served or loaded.
+- [Rock Face 03](https://polyhaven.com/a/rock_face_03) is a CC0 material. Local assets: existing `rock_face_03.jpg` diffuse; new `mineral-surface.webp` contains the OpenGL normal's R/G and official measured roughness in B, losslessly packed at 768² (1,092,246 bytes). These images shade the complete set of continuous cliffs using triplanar projection and source-neutralized color.
+- [Poly Haven asset license](https://polyhaven.com/license), CC0 1.0. Both assets are downloaded data only. No runtime third-party requests.

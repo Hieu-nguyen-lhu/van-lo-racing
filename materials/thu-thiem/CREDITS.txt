@@ -1,0 +1,5 @@
+Thủ Thiêm original track, hero frontage and adjacent apron (not Bến Mưa assets/layout).
+Poly Haven CC0: https://polyhaven.com/license
+plaster-*: Painted Plaster Wall https://polyhaven.com/a/painted_plaster_wall (1K diffuse, OpenGL normal, roughness)
+paver-*: Concrete Pavement https://polyhaven.com/a/concrete_pavement (1K diffuse, OpenGL normal, roughness; 1.8m tile)
+Do not use baked preview renders or site thumbnails as textures.

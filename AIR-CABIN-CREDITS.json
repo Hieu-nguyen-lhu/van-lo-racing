@@ -1,0 +1,36 @@
+{
+  "source": "Poly Haven Fabric Leather 01",
+  "author": "Rob Tuytel",
+  "license": "CC0-1.0",
+  "sourcePage": "https://polyhaven.com/a/fabric_leather_01",
+  "licensePage": "https://polyhaven.com/license",
+  "api": "https://api.polyhaven.com/files/fabric_leather_01",
+  "physicalTileMetres": 0.4,
+  "original": {
+    "nor_gl": {
+      "name": "nor_gl",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_nor_gl_1k.jpg",
+      "size": 679548,
+      "md5": "1846424108D23C79A3E46A3E5FD3C6BC",
+      "sha256": "A6CE4658C551D6C1576B9E0253791322AC02FC1CCF5C836D7E7E8D168EA30E51"
+    },
+    "Rough": {
+      "name": "Rough",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_rough_1k.jpg",
+      "size": 577850,
+      "md5": "8984AFB0139F961A4A05D58F3C9403DF",
+      "sha256": "E86B189A48F0DE9EA7E6ABB6A0A45220EE199B1228335952E1E130A16778D1E4"
+    }
+  },
+  "treatment": "Normal averaged in signed tangent space then renormalized, roughness raw linear box average, both saved lossless. No diffuse colour, AO, original logos or image fragments are painted into the game.",
+  "art": {
+    "leather_n512.webp": {
+      "bytes": 317766,
+      "sha256": "47c86e7ee6b652b4f0ba04c7c51af407d04e4903fb1ec83f113db6d28a223209"
+    },
+    "leather_r256.webp": {
+      "bytes": 39618,
+      "sha256": "5d501f970b3989f40d1d81096e4cf0d19249834353bdd6006990719a8bbed29f"
+    }
+  }
+}

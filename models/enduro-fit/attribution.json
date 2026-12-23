@@ -1,0 +1,19 @@
+{
+  "slug": "vanlo-dinh29-enduro-fit",
+  "title": "Enduro Bike",
+  "artist": "vinish.dev",
+  "source": "https://vinish.dev/free-3d-models/bicycles",
+  "download": "https://vinish-models.pages.dev/bicycles/enduro-bike.glb",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "“Enduro Bike” by vinish.dev (https://vinish.dev/free-3d-models/), licensed CC BY 4.0. Modified for Vạn Lộ: uniform fit to drivetrain/wheelbase; separate rider grip fit; edited brackets, capped hardware, shock reservoir and stanchions; articulated cockpit, linkage, skin weights; material grouping and distance detail. Original nine image bitstreams retained. No author endorsement.",
+  "files": [
+    "models/enduro-fit/enduro29-hero.glb",
+    "models/enduro-fit/enduro29-lod.glb"
+  ],
+  "originalSha256": "0dc6ce91f81e1119562ab80b8dd74413b476f31361beaa8018402019bb3ff30f",
+  "sha256": [
+    "0a64e2299e4d58886bc5af5bfdc18197fa22061d6115fc032fe7cb73bd3c9bb9",
+    "400b88921f5e45d6fd2e404c16ac0d25fdbd3666f56ec76252179b49baf457c8"
+  ]
+}

@@ -1,0 +1,17 @@
+BACH MA WOODLAND ART / SOURCES
+This folder contains adapted original artwork from Strada by Leonxlnx and Strada contributors (MIT).
+The full upstream license is bundled at ../STRADA-LICENSE.txt.
+Source project and revision:
+https://github.com/Leonxlnx/Strada/tree/49c6e860c5370dbeac152e8b1a59f57cb88c219a
+
+Local asset              Upstream file                 SHA-256 of original
+grove-meshes.vl          public/models/pass.bin        b59ea3ebf5168fcd7bd06a53ded6a20af1bd4da9e50200f8ad9735d1874d0d56
+botany.webp              public/surface/botany.webp    70aff7b4198d4e4abb2e020b850f135ac80bca95c00e4c5c18ca9f4510ea013d
+treeline.webp            public/surface/treeline.webp  528e20b06a9d1e6bd6bf5a5395edd6756eb0bbb795c3f2e87fbecc1c9c20678d
+bark.webp                public/surface/bark.png       6abbf7095b783b932b5d34e36a0ba09f1cb460e505414c02ed5441b4e82b505f
+
+Changes: the tree, rock and scree mesh geometry was re-encoded as quantized compact vertices with
+16-bit triangle indices for WebGL. Botanical sheets and direction-specific crown silhouettes
+were resized and re-encoded. Bark surface channels were converted into a small opaque albedo.
+The route, near/far forest placement, contact with the terrain, shaders, display hierarchy and
+per-section instancing are Vạn Lộ's own integration. No Strada film, music, UI or branding included here.

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "model": "Porsche 963 LMDh",
+    "author": "kilianhoffmann13 · LibreCorsa",
+    "license": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/porsche-963-lmdh-hypercar-d786aa263a804254aa92543dda11dba0",
+    "creditPath": "./models/van01-lmdh/CREDITS.txt",
+    "note": "Nguyên mẫu đua sức bền với khoang lái thật của mô hình, kính chắn gió và bốn cụm bánh riêng. Bản chuyển thể bỏ tem hãng.",
+    "assets": [
+      "./models/van01-lmdh/hero.glb"
+    ]
+  },
+  {
+    "id": 2,
+    "model": "Sci-Fi Buggy",
+    "author": "TiyaMakes",
+    "license": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/sci-fi-buggy-085bd97876a64eacbc041299ac945e9c",
+    "creditPath": "./models/LICENSE-bao-external-racebuggy.txt",
+    "note": "Buggy khung hở, bốn bánh gai, vô-lăng và phuộc riêng. Vị trí ghế và gác chân được căn theo khoang xe.",
+    "assets": [
+      "./models/bao-external-racebuggy.glb"
+    ],
+    "activeByDefault": false,
+    "status": "Mặc định dùng xe gốc. Thông tin tác giả/giấy phép này chỉ cho mẫu Tiya cũ; mẫu đó không được khuyến nghị."
+  },
+  {
+    "id": 3,
+    "model": "Three Cylinder Naked Street Bike",
+    "author": "Jamie Hamel-Smith",
+    "license": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/three-cylinder-naked-street-bike-0897a975845647919728095d117a6255",
+    "creditPath": "./models/ROADSTER-CREDITS.json",
+    "note": "Mô tô naked ba xi-lanh với khối động cơ để lộ, hai cụm bánh riêng và yên dùng vật liệu da của Poly Haven.",
+    "assets": [
+      "./models/triplet-roadster.glb",
+      "./models/triplet-roadster-lite.glb",
+      "./models/triplet-roadster-links.glb",
+      "./models/triplet-roadster-links-lite.glb"
+    ],
+    "modification": "Derived travel-linked fork, caliper, mudguard and rear swingarm; restore earlier donor geometry with roadsterSuspension=0."
+  },
+  {
+    "id": 4,
+    "model": "Jump Dirt Bike",
+    "author": "vinish.dev",
+    "license": "CC BY 4.0",
+    "source": "https://vinish.dev/free-3d-models/premium-motorcycles",
+    "creditPath": "./models/mx-jump/CREDITS.json",
+    "note": "Xe cào cào vàng xanh của Vinish với phuộc trước, bộ truyền động và lốp gai có hình khối. Tay và chân người lái đặt theo ghi đông và gác chân mẫu mới.",
+    "assets": [
+      "./models/mx-jump/jump.glb"
+    ]
+  }
+]

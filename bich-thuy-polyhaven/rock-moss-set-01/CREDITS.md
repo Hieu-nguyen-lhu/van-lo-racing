@@ -1,0 +1,6 @@
+# Rock Moss Set 01 · Bích Thủy
+- Asset: [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01) by Kless Gyzen, [Poly Haven CC0](https://polyhaven.com/license). Original real scan glTF at 1K, downloaded from the official file list, not another site's mirror.
+- For the Bích Thủy visual experiment, do not load it at runtime except on the opted-in route. Self-host relative URL; no calls to Poly Haven APIs or CDNs by the game. Do not treat Poly Haven gallery photos or site code as part of the asset.
+- Contains the six models in the provider package; used members `rock_moss_set_01_rock03` (5,000 triangles, 2.109 × 1.100 × 2.080 m) and `rock_moss_set_01_rock06` (8,994 triangles, 2.126 × 1.262 × 2.757 m). Native normal is OpenGL; roughness texture and no metal. First shown with intentionally different scale and exact individual terrain anchors, not source showroom translations.
+- Total package (excluding this credits note) 1,937,065 bytes; per-file MD5 metadata checked on intake and audited by `tools/check-bich-thuy-rooted-models.mjs`.
+- No ShareTextures files, official Poly Haven Pine Tree 01, or Sketchfab models included here. Installed Tevy conifers/other ground assets credited separately in `public/models/credits.json`.

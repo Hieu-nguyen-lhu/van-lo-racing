@@ -1,0 +1,64 @@
+{
+  "asset": "Worn Corrugated Iron",
+  "page": "https://polyhaven.com/a/worn_corrugated_iron",
+  "license": "CC0-1.0",
+  "licensePage": "https://polyhaven.com/license",
+  "authors": [
+    "Dimitrios Savva (Photography)",
+    "Jenelle van Heerden (Processing)"
+  ],
+  "scaleMetres": 1.8,
+  "derivedFrom": "Official 1K CC0 JPEG; Lanczos resize; 768 sRGB diffuse WebP quality93, 640 linear OpenGL normal renormalized and lossless WebP, 512 linear ARM quantized with 2/255 max error then lossless WebP, runtime local only.",
+  "officialMetadata": "https://api.polyhaven.com/files/worn_corrugated_iron",
+  "files": {
+    "roof-painted-768.webp": {
+      "role": "Diffuse",
+      "colorSpace": "sRGB",
+      "pixels": [
+        768,
+        768
+      ],
+      "bytes": 193488,
+      "sha256": "b03f16966e55b348759ef0a42ade2ee472b87e8c9bd3ce5157eaac41a09e4933",
+      "sourceJpeg": {
+        "size": 868207,
+        "sha256": "8980bec97815510c828cb6b3d840c05345eb44212e34c212c39ec54c0abecaa3",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_corrugated_iron/worn_corrugated_iron_diff_1k.jpg",
+        "md5": "dee4306e2c337afcb3a815eb3345c7bd"
+      }
+    },
+    "roof-normal-gl-640.webp": {
+      "role": "nor_gl",
+      "colorSpace": "linear",
+      "pixels": [
+        640,
+        640
+      ],
+      "bytes": 650158,
+      "sha256": "307af8e2a69779a0e030e7529abee8e2e5e92faa844cb46fdb080ac91d6714ae",
+      "sourceJpeg": {
+        "size": 1032507,
+        "sha256": "e3972aa29ba1443f44f51a0fd5e5ca178cdbaf0b24b1af93d9e71c7b81c34d95",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_corrugated_iron/worn_corrugated_iron_nor_gl_1k.jpg",
+        "md5": "b1fdf9a7fa3ca2764fe1621a6bdea0db"
+      }
+    },
+    "roof-ao-rough-metal-512.webp": {
+      "role": "arm",
+      "colorSpace": "linear",
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 167024,
+      "sha256": "0188363410299ee0ba646257840c962ef76baccf4a90b0c6bf7775e798ec4ad8",
+      "sourceJpeg": {
+        "size": 709754,
+        "sha256": "f5225e41ed4d810a11d4660a8d0c81443eb522fab9db1bfb19079b29d4b5b5c7",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_corrugated_iron/worn_corrugated_iron_arm_1k.jpg",
+        "md5": "f3b57105dd0a36bac14baa49bb868264"
+      }
+    }
+  },
+  "plasterAlreadyInProject": "public/materials/thu-thiem/CREDITS.txt"
+}

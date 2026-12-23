@@ -1,0 +1,9 @@
+LC-LMDH endurance prototype for Van Lo, ID 1.
+Model: Porsche 963 LMDh Hypercar by kilianhoffmann13.
+Original: https://sketchfab.com/3d-models/porsche-963-lmdh-hypercar-d786aa263a804254aa92543dda11dba0
+License: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+Source of the distributed adaptation: LibreCorsa, https://librecorsa.org/cars/lc-lmdh/model/lc-lmdh.glb
+Attribution and changes: https://github.com/librecorsa/librecorsa/blob/main/CREDITS.md
+LibreCorsa simplified original, removed logos/livery and air-jack animation, set real-world scale, separated rim/tyre hubs and steering. Van Lo retains original proportions and embedded material maps, adds race paint and independent functional brake emission, assigns four wheel pivots and optional lightweight view. This pack contains no LibreCorsa code, tyre sidewall pack, engine audio or other media.
+No affiliation with or endorsement by Porsche, the model creator, manufacturers, sponsors or race organisers.
+

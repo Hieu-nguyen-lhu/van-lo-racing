@@ -1,0 +1,16 @@
+{
+  "name": "Sci-Fi Shuttle",
+  "creator": "tevy",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://tevy.dev/models/scifi-shuttle",
+  "near": {
+    "url": "https://tevy.dev/models/scifi-shuttle/v1/lod0.glb",
+    "sha256": "a4c00ffd3e6c8d8ca769f7be5be029057668b671f078645678b5af619fc966f7"
+  },
+  "far": {
+    "url": "https://tevy.dev/models/scifi-shuttle/v1/lod1.glb",
+    "sha256": "6389df7e4437f9f37b3b843b3272ea1918f4731f893cd96abe442b8c1273b879"
+  },
+  "changes": "GLB files byte-identical to official original. Runtime uniform 0.95 scale, glazed surface renderer adaptation for gameplay, civilian visual replacement."
+}

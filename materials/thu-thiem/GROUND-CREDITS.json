@@ -1,0 +1,50 @@
+{
+  "source": "https://polyhaven.com/a/mud_forest",
+  "license": "https://polyhaven.com/license",
+  "license_id": "CC0",
+  "author": "eye-candy.xyz",
+  "tile_metres": 2.3,
+  "pillow": "13.0.0",
+  "maps": {
+    "ground-color.jpg": {
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_diff_1k.jpg",
+      "source_sha256": "6b874ef298dd06671624032311e0dd1456251a92e396883852bf5ec75cd099eb",
+      "source_bytes": 952076,
+      "sha256": "3e46997e530e3479ac6ec9e2258801c03cb75e620aace56ed6d8d2376a9337e9",
+      "bytes": 316534,
+      "jpeg_quality": 88,
+      "jpeg_subsampling": 2,
+      "mean_absolute_error_8bit": [
+        3.2661,
+        2.887,
+        3.4892
+      ]
+    },
+    "ground-normal.jpg": {
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_nor_gl_1k.jpg",
+      "source_sha256": "7ccce706a05d804ecf961c4c6be2ab5f496e717e05b13bd87fa086c9e082c3cf",
+      "source_bytes": 1480930,
+      "sha256": "9a17856218af6eed86c3465299c275dbebbaf5533175ccfa5c0dcba90ed02258",
+      "bytes": 805268,
+      "jpeg_quality": 90,
+      "jpeg_subsampling": 0,
+      "mean_absolute_error_8bit": [
+        4.3368,
+        3.5237,
+        4.0974
+      ]
+    },
+    "ground-rough.jpg": {
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mud_forest/mud_forest_rough_1k.jpg",
+      "source_sha256": "311356ce27ac527a429184145a5939c015b6f1671886e6f6370591cb03331861",
+      "source_bytes": 251645,
+      "sha256": "743c520b9ad3c04aa3e9286972650dde0afe09988d89938ff6744c0a8fa24ee6",
+      "bytes": 31059,
+      "jpeg_quality": 87,
+      "jpeg_subsampling": 0,
+      "mean_absolute_error_8bit": [
+        0.557
+      ]
+    }
+  }
+}

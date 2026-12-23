@@ -1,0 +1,45 @@
+{
+  "slug": "vanlo-dinh29-alpine-rider",
+  "title": "Vạn Lộ / Alpine trail rider",
+  "license": "CC0-1.0 (underlying assets)",
+  "source": "https://tevy.dev/models/cyclist",
+  "credit": "Cyclist v1 by Tevy, CC0 1.0. Jersey Melange: photography by colormass and processing by Rico Cilliers for Poly Haven, CC0 1.0. Vạn Lộ authors adapted the cycling mesh and re-authored trail clothing, guards, gloves, shoes, helmet, optics, fit and texture composition. No third-party logos. No brand endorsement.",
+  "sources": [
+    {
+      "title": "Cyclist v1",
+      "url": "https://tevy.dev/models/cyclist",
+      "download": "https://tevy.dev/models/cyclist/v1/lod0.glb",
+      "license": "CC0-1.0",
+      "originalHeroSha256": "e345ba216132d32217d099b6c4bbbdb2e8370d58a1c5bee38ee107facd80ebc5",
+      "originalLiteSha256": "004d368ae5c3933b77eb159f338b1023cac50eebdffc0f94ef449b940c00b3bb"
+    },
+    {
+      "title": "Jersey Melange",
+      "url": "https://polyhaven.com/a/jersey_melange",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "files": [
+        {
+          "path": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jersey_melange/jersey_melange_diff_1k.jpg",
+          "md5": "1deffa51428e4828478075d2a1b34ac9"
+        },
+        {
+          "path": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jersey_melange/jersey_melange_nor_gl_1k.jpg",
+          "md5": "80ced35905a68e5e92fc1018f1078025"
+        },
+        {
+          "path": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/jersey_melange/jersey_melange_rough_1k.jpg",
+          "md5": "aa0a9ffa26087cd8f439e80034e39caa"
+        }
+      ]
+    }
+  ],
+  "files": [
+    "models/trail-rider/downhill-hero.glb",
+    "models/trail-rider/downhill-lite.glb"
+  ],
+  "sha256": [
+    "05fd4eeba47cf2d87af0f09bf64d046b428de24778ba811f514503c139678d02",
+    "047e4575a5e96e179ffd26b09800bad7f95495cc2de09240b7562c9875d66062"
+  ]
+}

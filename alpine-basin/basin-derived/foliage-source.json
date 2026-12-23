@@ -1,0 +1,30 @@
+{
+  "width": 1152,
+  "height": 1152,
+  "elevations": [
+    0,
+    22,
+    45,
+    70
+  ],
+  "meta": [
+    {
+      "name": "scots-pine",
+      "realHeight": 21.020493198423203,
+      "cardMetresAcross": 22.281722790328597,
+      "rootUV": 0.02083333333333337,
+      "source": "https://tevy.dev/models/scots-pine",
+      "license": "CC0-1.0",
+      "capture": "8 azimuths by 4 elevations orthographic, derived from complete game GLB mesh + KTX2 albedo/mask, not a handdrawn tree"
+    },
+    {
+      "name": "silver-birch",
+      "realHeight": 17.22152443230152,
+      "cardMetresAcross": 18.254815898239613,
+      "rootUV": 0.02083333333333337,
+      "source": "https://tevy.dev/models/silver-birch",
+      "license": "CC0-1.0",
+      "capture": "8 azimuths by 4 elevations orthographic, derived from complete game GLB mesh + KTX2 albedo/mask, not a handdrawn tree"
+    }
+  ]
+}

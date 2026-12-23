@@ -1,0 +1,12 @@
+Vạn Lộ / alternate complete cycle models
+Licensing: Creative Commons Zero 1.0 Universal (CC0), https://creativecommons.org/publicdomain/zero/1.0/
+Assets with PBR textures from Mint; the source pages dedicate these exact public binary files to CC0:
+superbike.glb: Superbike (Mint), https://mint.gg/free-3d-models/superbike
+motocross.glb: Blue Motocross Bike (Mint), https://mint.gg/free-3d-models/blue-motocross-bike
+enduro29.glb: Mountain Bike (Mint), https://mint.gg/free-3d-models/mountain-bike
+Original source downloads, unmodified. All mesh segmentation, animated per-node mounts, wheels, materials and gameplay integration are local Vạn Lộ work. No project reference game assets copied.
+
+Race-reference dimensions checked on 2026-12-20 (visual study only, no brand geometry or texture copied):
+- Chớp 900: Yamaha R1 GYTR race proportions: https://www.yamaha-motor.eu/gb/en/motorcycles/supersport/pdp/r1-gytr-2025/ and Yamaha 17 in tyre fact sheet: https://cdn2.yamaha-motor.eu/prod/product-assets/2025/YZF1000R1GYTR/Factsheets/2025-YZF1000R1GYTR_fr-BE.pdf ; forged alloy wheel example: https://www.yamaha-motor.eu/ie/en/accessories/motorcycles/pdp/gytr-marchesini-r1-aluminium-rear-wheel-black-gyt-rbrer-bl-a0/
+- Sơn Ca MX: Yamaha USA YZ450F independent front/rear bead sizes and widths: https://www.yamahamotorsports.com/models/26-yz450f/specs
+- Đỉnh 29: Trek Session Downhill race geometry, 29 in wheels, dual-crown Boxxer fork and 200 mm front brake-class components: https://www.trekbikes.com/us/en_US/bikes/mountain-bikes/downhill-mountain-bikes/session/session-9-x01/a/37057/

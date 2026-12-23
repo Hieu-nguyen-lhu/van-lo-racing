@@ -1,0 +1,3 @@
+Vách Mạch, a fictional Vạn Lộ landscape. Source: Federal Office of Topography swisstopo. OGD terms: https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
+Aerial Rocks 02, Rob Tuytel / Poly Haven CC0, https://polyhaven.com/a/aerial_rocks_02
+Scots pine / silver birch by Tevy, CC0; local public/models/credits.json. Water, layout and original canopy placement: Vạn Lộ.

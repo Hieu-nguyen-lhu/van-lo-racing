@@ -1,0 +1,4 @@
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+Các tổ chức được giao phụ trách chương trình Copernicus theo luật hoặc theo ủy quyền không chịu trách nhiệm đối với bất kỳ việc sử dụng Copernicus WorldDEM-30 nào.
+No endorsement implied.
+https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf

@@ -1,0 +1,37 @@
+{
+  "asset": "Sand 03",
+  "id": "sand_03",
+  "creator": "Charlotte Baglioni",
+  "widthMetres": 2,
+  "assetPage": "https://polyhaven.com/a/sand_03",
+  "license": "CC0 1.0",
+  "licensePage": "https://polyhaven.com/license",
+  "metadata": "https://api.polyhaven.com/files/sand_03",
+  "purpose": "Original Vạn Lộ Mũi Né right-hand bank toe, optional local experiment. No diffuse, no road use. Bytes unchanged.",
+  "files": [
+    {
+      "name": "sand_03_nor_gl_1k.jpg",
+      "semantic": "signed OpenGL +Y tangent normal, RGB linear",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "bytes": 884706,
+      "supplierMd5": "ad8d6ce28344b1d8f241cbd7796243dc",
+      "sha256": "1bde5f49ea78f94bcad73592696bf3949711c4ac197133b710c0c8521b6e996b",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_03/sand_03_nor_gl_1k.jpg"
+    },
+    {
+      "name": "sand_03_rough_1k.jpg",
+      "semantic": "linear roughness, G channel",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "bytes": 291218,
+      "supplierMd5": "b09beddb9981ec5fb402c12f04751c15",
+      "sha256": "5c9ead290a94913cfa2d0452a576ba527b50301fe208f2ffc4861e42a8fea45b",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_03/sand_03_rough_1k.jpg"
+    }
+  ]
+}

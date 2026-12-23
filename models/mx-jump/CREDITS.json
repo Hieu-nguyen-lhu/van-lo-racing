@@ -1,0 +1,10 @@
+{
+  "title": "Jump Dirt Bike",
+  "author": "vinish.dev",
+  "source": "https://vinish.dev/free-3d-models/premium-motorcycles",
+  "asset": "https://vinish-characters.pages.dev/premium-motorcycles/jump-dirt-bike.glb",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sha256": "0e440c833d8ac4376e2974a9d4deb1a09b7064e4525dd7e41d9154650a46d359",
+  "adaptation": "Original binary unchanged. Game mounts its near/far art on existing rider and axle pivots, aligns the grips and omits display stand / static puff meshes."
+}

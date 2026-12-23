@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi" data-type="software">
+<head><script>(()=>{const u=new URL(location.href),q=u.searchParams,stock=q.get('previewStock')==='1',keys=()=>[...q.keys()];const set=(k,v)=>{const hits=keys().filter(x=>x.toLowerCase()===k.toLowerCase());if(hits.length===0)q.set(k,v);else if(hits.length!==1||hits[0]!==k){for(const h of hits)q.delete(h);q.set(k,'0')}};if(!keys().some(x=>/^(room|lan|online|invite|session|replay|ghost|spectator)$/i.test(x))){if(!keys().length){for(const [k,v] of Object.entries({track:3,ride:0,mode:0,view:0,quality:2,weather:0}))q.set(k,v)}if(stock){set('mtbEnduroFit','0');set('mtbRiderFit','0');set('civilRacer','0');set('lmdhBody','0');set('baoExternal','0');set('roadster','0');set('mxJump','0')}else{set('civilRacer','0');set('lmdhBody','1');set('lmdhCabinView','7');set('baoExternal','0');set('roadster','1');set('mxJump','1');set('roadbookUI','1');set('gtCabinWheel','6');set('airCabinTrim','6');set('thuThiemRiverYard','1');set('muiNeForesaddle','2');if(q.get('track')==='3'&&q.get('ride')==='6'&&q.get('mode')==='2'&&q.get('weather')==='1'){set('vachMach','1');set('vachMachFinish','1');set('vachMachRetry','1')}}if(u.search!==location.search)history.replaceState(null,'',u.href)}})();</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="page-type" content="software"><meta name="site-kind" content="gaming"><meta name="theme-color" content="#111519"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23dbfa33' d='M0 4H10L14 23L28 4H39L17 36H8Z'/%3E%3C/svg%3E"><title>Vạn Lộ — Đua xuyên Việt</title>
+  <script type="module" crossorigin src="./assets/index-BlJT_Jao.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B0thDQ1R.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<main id="home" aria-label="Màn hình chính Vạn Lộ">
+ <header class="menu-header">
+  <div class="brand menu-brand" aria-label="Vạn Lộ">
+   <svg viewBox="0 0 60 38" aria-hidden="true"><path fill="currentColor" d="M0 3h12l5 21L33 3h12L19 36H8zm23 33L49 3h11L34 36z"/></svg>
+   <span>VẠN LỘ<small>ĐUA XUYÊN VIỆT</small></span>
+  </div>
+  <a id="ta-vista-credit" hidden href="./TA-XUA-SOURCE.txt" target="_blank" rel="noopener" style="font-size:11px;color:inherit">Nguồn địa hình</a>
+  <div class="tools menu-tools" aria-label="Công cụ">
+   <button data-action="audio" type="button" aria-label="Bật hoặc tắt âm thanh" title="Âm thanh (M)"></button>
+   <button data-action="guide" type="button" aria-label="Hướng dẫn điều khiển" title="Hướng dẫn điều khiển"><i data-lucide="keyboard"></i></button>
+   <button data-action="settings" type="button" aria-label="Cài đặt" title="Cài đặt"><i data-lucide="settings-2"></i></button>
+   <button data-action="full" type="button" aria-label="Toàn màn hình" title="Toàn màn hình (F)"><i data-lucide="maximize"></i></button>
+  </div>
+ </header>
+
+ <div class="menu-stage">
+  <section class="feature" aria-labelledby="title">
+   <div class="eyebrow"><span aria-hidden="true"></span><b id="kicker"></b></div>
+   <h1 id="title" aria-live="polite"></h1>
+   <div id="details"></div>
+   <div class="launch-actions">
+    <button data-action="start" class="primary" type="button">Xuất phát <i data-lucide="chevrons-right"></i></button>
+    <span class="public-mode">Bản chơi đơn · <a href="./THIRD-PARTY.html">Nguồn và giấy phép</a></span>
+   </div>
+   <div class="nav menu-course" aria-label="Chọn cung đường">
+    <button data-action="prev" type="button" aria-label="Cung đường trước" title="Cung đường trước (←)"><i data-lucide="chevron-left"></i></button>
+    <div id="dots"></div>
+    <button data-action="next" type="button" aria-label="Cung đường sau" title="Cung đường sau (→)"><i data-lucide="chevron-right"></i></button>
+   </div>
+  </section>
+  <div class="orbit-cue" aria-hidden="true">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-4 4 4 4m10-8 4 4-4 4M3 10h18M9 18h6"/></svg><span>Kéo để xoay góc nhìn</span>
+  </div>
+ </div>
+
+ <div class="menu-console">
+  <div class="console-title"><span>Thiết lập chặng đua</span><span class="console-line"></span><span class="console-help"><kbd>Enter</kbd> Xuất phát &nbsp; <kbd>←</kbd> <kbd>→</kbd> Đổi chặng</span></div>
+  <div class="dock">
+   <button data-action="garage" type="button" class="pick"><i data-lucide="car-front"></i><span><small>Phương tiện</small><strong id="vehicle"></strong></span><i data-lucide="chevrons-up-down"></i></button>
+   <button data-action="mode" type="button" class="pick"><i data-lucide="flag"></i><span><small>Chế độ</small><strong id="mode"></strong></span><i data-lucide="chevrons-up-down"></i></button>
+   <button data-action="sky" type="button" class="pick"><span id="sun"></span><span><small>Thời tiết</small><strong id="weather"></strong></span><i data-lucide="chevrons-up-down"></i></button>
+  </div>
+ </div>
+</main>
+<div id="hud" hidden>
+ <div class="timer"><span id="rank"></span><b id="clock"></b><small id="remaining"></small><div><em id="progress"></em></div></div>
+ <div class="tools">
+  <button data-action="reset" title="Trở lại đường đua"><i data-lucide="rotate-ccw"></i></button>
+  <button data-action="camera" title="Camera"><i data-lucide="camera"></i></button>
+  <button data-action="pause" title="Tạm dừng"><i data-lucide="pause"></i></button>
+ </div>
+ <canvas id="map" width="360" height="360"></canvas>
+ <div class="dash"><b id="gear"></b><strong id="speed"></strong> km/h<div><em id="boost"></em></div><small id="power"></small></div>
+ <div id="callout"></div><div id="hint"></div>
+ <div id="touch">
+  <div><button data-key="a">‹</button><button data-key="d">›</button></div>
+  <div id="lift"><button data-key="arrowup">↑</button><button data-key="arrowdown">↓</button></div>
+  <div><button data-key="shift">⚡</button><button data-key=" " id="drift">Trượt</button><button data-key="s">Phanh</button><button data-key="w">Ga</button></div>
+ </div>
+</div>
+<dialog id="modal"></dialog>
+<div id="boot"><strong>VẠN LỘ</strong><span>Đang dựng đường đua…</span></div>
+</body></html>
+
+
